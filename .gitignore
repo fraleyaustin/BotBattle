@@ -1,0 +1,15 @@
+/data/
+/uploads/*
+!/uploads/index.php
+!/uploads/icons/
+/uploads/icons/*
+!/uploads/icons/index.php
+/tests/results/
+.env
+.env.*
+!.env.example
+*.log
+/node_modules/
+/.vscode/
+Thumbs.db
+.DS_Store
